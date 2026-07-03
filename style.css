@@ -1,0 +1,38 @@
+    body {
+        background-color: black;
+    }
+
+    h1 {
+        text-transform: uppercase;
+        font-size: 2rem;
+    }
+    .poster {
+        width: 50%;
+        margin-left: 25%;
+        margin-top: 100px;
+        color: white;
+        font-family: "Libre Baskerville", serif;
+        text-align: center;
+    }
+    .peterwise-motivation-img {
+        border: 5px solid white;
+        width: 100px;
+}
+.red-text {
+    color: blue;
+}
+.blue-text {
+    color: blue;
+}
+.green-text {
+    color: blue;
+}
+.yellow-text {
+    color: white;
+}
+#main {
+    color: white;
+}
+p[draggable="true"] {
+    color: white;
+}
